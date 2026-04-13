@@ -1,4 +1,4 @@
-# clip-retrieval — Moksh Jain
+# clip-retrieval — MinitChitroda
 
 [![pypi](https://img.shields.io/pypi/v/clip-retrieval.svg)](https://pypi.python.org/pypi/clip-retrieval)
 [![NPM version](https://badge.fury.io/js/clip-retrieval-front.svg)](http://badge.fury.io/js/clip-retrieval-front)
@@ -507,13 +507,3 @@ cd ..
 pip install -e .
 ```
 
-## Citation
-
-Project maintained and engineered by Moksh Jain
-```
-
----
-
-For questions or collaboration, contact me at [mokshjaindev@gmail.com](mailto:mokshjaindev@gmail.com).
-
-Copyright (c) 2026 Moksh Jain
